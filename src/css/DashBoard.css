@@ -1,0 +1,157 @@
+/* HEADER  ---------------------------------------------------------------------------*/
+:where(.header__top, .header__bot) {
+    background: var(--card);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-light);
+    margin-top: .5rem;
+    padding: 1rem;
+    border-radius: var(--radius);
+}
+
+.header__top {
+    border-bottom: 5px solid rgb(43, 42, 104);
+}
+
+.header__bot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.header__bot input {
+    flex: 1;
+    padding: .7rem;
+}
+
+.header__bot input:focus,
+.filter-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 1px var(--primary);
+}
+
+.header__bot button {
+    padding: 0.5rem;
+    background: var(--primary);
+}
+
+/* filter Select */
+.filter-select {
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* Table Card ---------------------------------------------------------------------------*/
+
+
+.table-card {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-light);
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+.table-scroll-container {
+    height: 400px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    /* Modern tarayıcılar için ince scroll */
+    scrollbar-color: #cbd5e0 #ffffff;
+}
+
+/* Tablo Genel Yapısı  */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    text-align: left;
+}
+
+/* Sticky HEADER*/
+.data-table thead th {
+    position: sticky;
+    top: 0;
+    background-color: #c8e0f8;
+    color: #4a5568;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 16px;
+    z-index: 20;
+    border-bottom: 2px solid #0000001e;
+}
+
+/* 5. Satır Tasarımı */
+.data-table tbody td {
+    padding: 14px 16px;
+    color: #2d3748;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+/* Satır Üzerine Gelince (Hover) */
+.data-table tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: background-color 0.2s ease;
+}
+
+/* Badge isim */
+.user-name {
+    font-weight: 600;
+    color: #1a202c;
+}
+
+/* BUTTON ACTİONS TABLE */
+.table__actions {
+    display: flex;
+    gap: 5px;
+}
+
+.table__actions button {
+    padding: .3rem .5rem;
+}
+
+.btn__edit {
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+    border: 1px solid #bee3f8;
+}
+
+.btn__edit:hover {
+    background-color: #bee3f8;
+}
+
+.btn__delete {
+    background-color: #fff5f5;
+    color: #c53030;
+    border: 1px solid #fed7d7;
+}
+
+.btn__delete:hover {
+    background-color: #fed7d7;
+}
+
+/* footer */
+.table-footer {
+    padding: 12px 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #edf2f7;
+    font-size: 0.85rem;
+    color: #718096;
+    font-weight: 600;
+}
+
+/* Kaydırma Çubuğu  (Chrome/Safari) */
+.table-scroll-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.table-scroll-container::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 10px;
+}

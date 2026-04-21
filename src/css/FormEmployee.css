@@ -1,0 +1,101 @@
+.form__modal-container {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.082);
+    backdrop-filter: blur(4px);
+    z-index: 20;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.form__modal-container.active {
+    opacity: 1;
+    visibility: visible;
+
+}
+
+.form__modal {
+    background: #fff;
+    padding: 1rem;
+    border-radius: var(--radius);
+    width: 100%;
+    max-width: 400px;
+    transition: var(--transition);
+    transform: scale(0);
+}
+
+.form__modal-container.active .form__modal {
+    transform: scale(1);
+}
+
+
+.form__top {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.708);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: --text-clr;
+}
+
+.form__top .close__icon {
+    stroke-width: 3px;
+    width: 30px;
+    height: 30px;
+    transition: var(--transition);
+    cursor: pointer;
+    color: var(--text-clr);
+}
+
+.form__top .close__icon:hover {
+    transform: rotate(90deg);
+}
+
+/* FORM----------------- */
+.form {
+    margin-top: 1rem;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form__input {
+    padding: .4rem;
+    background: #fff;
+    font-size: 14px;
+}
+
+
+/* FORM ACTİONS */
+.form__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form__actions button {
+    width: 100%;
+    padding: 0.4rem;
+    text-shadow: 0 0 10px black;
+}
+
+.form__cancel {
+    background: rgb(255, 67, 67);
+}
+
+.form__register {
+    background: rgb(0, 157, 0);
+}
+
+.form__update {
+    background: orange;
+}
