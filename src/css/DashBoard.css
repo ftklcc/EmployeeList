@@ -155,3 +155,14 @@
     background: #cbd5e0;
     border-radius: 10px;
 }
+
+@media screen and (max-width:767px) {
+    .header__bot {
+        flex-direction: column;
+    }
+
+    .header__bot input,
+    .header__bot select {
+        width: 100%;
+    }
+}
